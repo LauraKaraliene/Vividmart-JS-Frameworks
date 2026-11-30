@@ -1,92 +1,82 @@
-# VividMart - eCommerce store created by Laura Karaliene (School Project)
+# VividMart - eCommerce Store
 
 ![eCommerce Store Screenshot](./src/assets/Screenshot-new.png)
 
-**VividMart** is a fictional online store where users can browse products, add them to their cart, and proceed to checkout. The store provides a seamless shopping experience with detailed product information, customer reviews, and intuitive navigation.
+VividMart is a fictional online store where users can browse products, explore product details, add items to their cart and complete a simulated checkout.
 
-## Description
-
-This project was created to apply advanced front-end development skills using **React** and **Bootstrap**. The store integrates with the **Noroff API** to retrieve product data, manage cart state, and handle checkout functionality.
+The project was developed as part of the JavaScript Frameworks course at Noroff, focusing on React, component-based development, state management and API integration.
 
 ### Goal
 
 To create a functional and responsive eCommerce platform where users can browse products, add them to a cart, and complete a checkout process.
 
+## Live Demo
+
+[Visit VividMart](https://vividmartstore.netlify.app/)
+
 ### Key Features
 
-- **Product Listing**: Browse a list of products fetched from the API.
-- **Product Details**: View detailed product information, including reviews and ratings.
-- **Search Bar**: Lookahead search functionality to quickly find products.
-- **Cart Management**: Add, update, and remove items from the cart.
-- **Checkout Process**: Simulate a purchase through a simple checkout flow.
-- **Responsive Design**: Ensures consistent experience across devices.
-
-### API Integration
-
-The project connects to the **Noroff API**, specifically the **/online-shop** endpoints:
-
-- **Retrieve Products**: Fetches product data including title, description, price, discount, images, and reviews.
-- **Retrieve Product Details**: Fetches detailed information for a single product.
-- **Cart Management**: Handles adding and updating cart items.
+- Product listings fetched from the Noroff REST API.
+- Detailed product pages with ratings and customer reviews.
+- Live product search.
+- Shopping cart management using Zustand.
+- Simulated checkout process.
+- Responsive design for desktop and mobile devices.
 
 ## Built With
 
-- [React](https://reactjs.org/)
-- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-- [Bootstrap](https://getbootstrap.com/) (v5.3)
-- [SCSS](https://sass-lang.com/)
-- [Zustand](https://zustand-demo.pmnd.rs/) (for state management)
-- [Netlify](https://www.netlify.com/) (for deployment)
+- React
+- JavaScript
+- Vite
+- Bootstrap
+- SCSS
+- Zustand
+- React Router
+- Noroff REST API
+- Netlify
+
+## API Integration
+
+The application uses the Noroff Online Shop API to retrieve product information, including prices, discounts, images, ratings and reviews.
+
+Shopping cart state is managed on the client side using Zustand.
 
 ## Getting Started
 
-### Installing
+### 1. Clone the repository
 
-1. Clone the repository:
+```bash
+git clone https://github.com/LauraKaraliene/Vividmart-JS-Frameworks.git
+```
 
-   ```bash
-   git clone https://github.com/LauraKaraliene/js-frameworks-ca.git
+### 2. Navigate to the project folder
 
-   ```
+```bash
+cd Vividmart-JS-Frameworks
+```
 
-2. Navigate to the project's directory:
+### 3. Install dependencies
 
-   ```bash
-   cd JS-Frameworks-CA
+```bash
+npm install
+```
 
-   ```
+### 4. Start the development server
 
-3. Open the project in the code editor of your choice:
+```bash
+npm run dev
+```
 
-   ```bash
-   code .
+### 5. Build for production
 
-   ```
+```bash
+npm run build
+```
 
-4. Install dependencies:
+## Resources
 
-   ```bash
-   npm install
+[Noroff API Documentation](https://docs.noroff.dev/docs/v2/basic/online-shop/)
 
-   ```
+## Contact
 
-5. Start the development server:
-
-   ```bash
-   npm run dev
-
-   ```
-
-6. To build the project for production:
-
-   ```bash
-   npm run build
-   ```
-
-### Deployed Version
-
-- **[VividMart](https://vividmartstore.netlify.app/)** – Check out the live version of the store.
-
-### Recources
-
-- **[Noroff API Documentation](https://docs.noroff.dev/docs/v2/basic/online-shop/)** – Learn more about the API used in this project.
+[LinkedIn](https://www.linkedin.com/in/laura-karaliene-31476657)
